@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIN and LLPIN Checker</title>
+  <meta name="description" content="Check the format of Indian CINs and LLPINs and see what each part means.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap"><span class="brand">FileSure</span><span class="product">CIN Checker</span></div>
+  </header>
+
+  <main class="wrap">
+    <h1>Check CINs and LLPINs</h1>
+    <p class="lead">Paste company or LLP numbers, one per line, to see what each one means.</p>
+    <p class="notice"><strong>Format check only.</strong> This does not confirm the company exists in MCA records.</p>
+
+    <section class="panel">
+      <label for="input">CINs and LLPINs</label>
+      <textarea id="input" rows="8" spellcheck="false" autocomplete="off" autocapitalize="characters"
+        placeholder="L17110MH1973PLC019786&#10;AAA-1234"></textarea>
+      <div class="actions">
+        <button type="button" id="check" class="primary">Check</button>
+        <button type="button" id="examples">Try examples</button>
+        <button type="button" id="clear">Clear</button>
+      </div>
+      <dl class="counts" aria-live="polite">
+        <div><dt>Total</dt><dd id="count-total">0</dd></div>
+        <div><dt>Valid</dt><dd id="count-valid" class="good">0</dd></div>
+        <div><dt>Needs review</dt><dd id="count-review" class="review">0</dd></div>
+        <div><dt>Invalid</dt><dd id="count-invalid" class="bad">0</dd></div>
+        <div><dt>Duplicates</dt><dd id="count-duplicates">0</dd></div>
+      </dl>
+      <p class="hint">Your text stays in this browser. Nothing is uploaded.</p>
+    </section>
+
+    <p id="message" class="message" role="status"></p>
+
+    <section id="empty" class="empty">
+      <p>Results will appear here.</p>
+      <p class="hint">New here? Press <strong>Try examples</strong>.</p>
+    </section>
+
+    <section id="results" hidden>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter results">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="valid" aria-pressed="false">Valid</button>
+          <button type="button" data-filter="review" aria-pressed="false">Needs review</button>
+          <button type="button" data-filter="invalid" aria-pressed="false">Invalid</button>
+        </div>
+        <input type="search" id="search" placeholder="Search number, state or type" aria-label="Search results">
+        <div class="exports">
+          <button type="button" id="copy">Copy results</button>
+          <button type="button" id="download">Download CSV</button>
+        </div>
+      </div>
+      <p id="showing" class="hint"></p>
+      <ol id="list" class="list"></ol>
+      <button type="button" id="more" class="more" hidden>Show more</button>
+    </section>
+  </main>
+
+  <footer class="wrap hint">Candidate take-home prototype. Not an official FileSure or MCA service.</footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/parser.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
