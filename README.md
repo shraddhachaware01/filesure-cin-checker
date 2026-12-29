@@ -1,5 +1,7 @@
 # FileSure CIN Checker
 
+**Live:** https://shraddhachaware01.github.io/filesure-cin-checker/
+
 ## 1. Overview
 A browser tool that checks the format of Indian company (CIN) and LLP (LLPIN) numbers and explains what each one encodes.
 
@@ -104,16 +106,6 @@ In the repository: Settings, Pages, Source "Deploy from a branch", branch `main`
 - React or build tools: more than a one-page tool needs
 - JavaScript modules: they do not load when the file is opened from disk
 - One large file: harder to test and explain
-
-## Five-minute video plan
-| Time | Show |
-|---|---|
-| 0:00-0:30 | The problem and the users |
-| 0:30-1:45 | Try examples, the three statuses, filters, CSV |
-| 1:45-2:45 | data.js, parser.js, app.js and the input flow |
-| 2:45-3:30 | Run the tests |
-| 3:30-4:30 | How you steered the AI: a claim you checked, a decision you made |
-| 4:30-5:00 | Limitations and next steps |
 
 ## Sources
 - 2000 circular (repost): https://groups.google.com/g/csmysore/c/IJXKiKugJII
