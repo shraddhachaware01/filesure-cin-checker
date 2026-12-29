@@ -35,6 +35,7 @@ full AI chat had to be submitted with the project.
   localhost links, no API keys or passwords, and the tests were run again.
 
 ## Final files
+These are the files currently in the GitHub repository:
 - index.html
 - css/styles.css
 - js/data.js
@@ -45,8 +46,10 @@ full AI chat had to be submitted with the project.
 - ai-chats/README.md
 - ai-chats/ai-use-summary.md (this file)
 
+No full-chat file is in the repository yet. This summary is not the full chat.
+
 ## Tests
 Command: node --test tests/parser.test.js
 Result: 36 tests, 36 pass, 0 fail.
 
-Full conversation available at the shared chat link submitted with this project.
+Full chat link: not added yet. The full, unedited AI chat share link (and the full chat as Markdown in ai-chats/) is still to be added by Shraddha before submission.
