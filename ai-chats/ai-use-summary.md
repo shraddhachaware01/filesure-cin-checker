@@ -53,3 +53,10 @@ Command: node --test tests/parser.test.js
 Result: 36 tests, 36 pass, 0 fail.
 
 Full chat link: not added yet. The full, unedited AI chat share link (and the full chat as Markdown in ai-chats/) is still to be added by Shraddha before submission.
+
+## My personal check
+
+I checked the live link and tests myself before submission.
+The live page opened correctly and the tests passed.
+
+
